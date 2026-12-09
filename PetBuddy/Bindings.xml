@@ -1,0 +1,8 @@
+<Bindings>
+    <Binding name="CLICK PetBuddyFeedButton:LeftButton" category="PetBuddy"/>
+    <Binding name="PETBUDDY_TOGGLE_MAIN" category="PetBuddy">
+        if PetBuddy and PetBuddy.ToggleMainUI then
+            PetBuddy:ToggleMainUI()
+        end
+    </Binding>
+</Bindings>

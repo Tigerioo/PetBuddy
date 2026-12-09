@@ -1,0 +1,41 @@
+## Interface: 16001, 16000, 11508
+## Title: |cffE08E45PetBuddy|r · 猎宠管家
+## Title-zhCN: |cffE08E45PetBuddy|r · 猎宠管家
+## Notes: Standalone WoW: Forever Hunter Pet Companion — lightweight PetDock (smart anti-buff quick-feed, dungeon Growl guard, happiness/loyalty alerts) plus Obsidian Forge 4-tab workbench (missing-skill tame navigator, offline stable & TP planner, 19-family raid synergy codex, Forever 415429 stat-scaling inspector & 1-click macros).
+## Notes-zhCN: 《魔兽世界：无限》独立猎人宠物助手：轻量随行管家条（防误喂烹饪一键喂食、进本低吼防社死警示、快乐度与忠诚度提醒）+ 黑曜工坊 4-Tab 工作台（缺口技能抓宠导航、离线兽栏与训练点模拟、19 家族图鉴与团本协同、无限服属性继承换算与一键宠物宏）。
+## Author: Tigerio
+## Version: 0.1.0
+## IconTexture: 132185
+## AddonCompartmentFunc: PetBuddy_OnAddonCompartmentClick
+## OptionalDeps: Polestar, Polestar_Nav, TomTom
+## SavedVariables: PetBuddyDB
+## SavedVariablesPerCharacter: PetBuddyCharDB
+
+# 1. Core Foundation (16001 / 12.x Engine Compliant)
+Core\Safe.lua
+Core\Compat.lua
+Core\DB.lua
+
+# 2. Authoritative Auto-Generated Data (Zero Hand-Authored Game Data)
+Data\Families.lua
+Data\PetSkills.lua
+Data\TameSources.lua
+Data\FoodDB.lua
+
+# 3. Core Systems
+Systems\FoodAdvisor.lua
+Systems\SkillTracker.lua
+Systems\StableCache.lua
+Systems\GuardWatcher.lua
+Systems\TooltipScanner.lua
+Systems\ScalingCalc.lua
+Systems\MacroPresets.lua
+
+# 4. Obsidian Forge UI & PetDock
+UI\Theme.lua
+UI\PetDock.lua
+UI\MainFrame.lua
+UI\MinimapButton.lua
+
+# 5. Bootstrap & Slash Commands
+Init.lua
